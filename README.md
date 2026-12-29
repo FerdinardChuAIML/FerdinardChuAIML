@@ -1,12 +1,12 @@
 # Hi, I'm Ferdinard Chu
 
-### AI & Machine Learning Specialist | Data Science | Mathematics Educator & Author
+### AI & Machine Learning Engineer | Data Scientist | Mathematics Educator & Author
 
 ---
 
 ## About Me
 
-I am a mathematics educator, author, and AI & Machine Learning specialist with a Master's degree in Mathematics and over 15 years of mathematics teaching experience.
+I am a mathematics educator, author, and AI & Machine Learning engineer with a Master's degree in Mathematics and over 15 years of mathematics teaching experience.
 
 My background in mathematics, analytical reasoning, and problem-solving complements my practical experience in Artificial Intelligence, Machine Learning, Data Science, and Generative AI.
 
